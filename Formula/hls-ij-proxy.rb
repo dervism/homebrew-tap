@@ -6,6 +6,12 @@ class HlsIjProxy < Formula
   license "MIT"
   head "https://github.com/dervism/hls-ij-proxy.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/dervism/homebrew-tap/releases/download/hls-ij-proxy-0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "b8c77f69c4c1deb46cef25af7637528300471781ac998148acaeca8d12a92a7e"
+    sha256 cellar: :any,                 x86_64_linux: "4a0f26e364be19c5aad8bad7224436a7a53a034eab375d59cfa000bbf81853cf"
+  end
+
   depends_on "rust" => :build
 
   def install
