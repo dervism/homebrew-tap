@@ -8,6 +8,7 @@ Homebrew formulae for projects by [dervism](https://github.com/dervism).
 | --- | --- |
 | [git-agent](#git-agent) | Generate git commit messages from your changes with a language model |
 | [egon-mcp](#egon-mcp) | MCP server for creating, editing, checking and rendering Egon.io domain stories |
+| [hls-ij-proxy](#hls-ij-proxy) | LSP relay that makes IntelliJ work with haskell-language-server |
 
 ### git-agent
 
@@ -25,6 +26,15 @@ Homebrew installs it from npm with its own Node, and links the agent skill that 
 with it to `$(brew --prefix egon-mcp)/share/egon-mcp/skill`. Its
 [README](https://github.com/dervism/egon-mcp#readme) explains how to connect it to
 Claude Code or Claude Desktop.
+
+### hls-ij-proxy
+
+[hls-ij-proxy](https://github.com/dervism/hls-ij-proxy) sits between IntelliJ's
+built-in LSP client and haskell-language-server, and tells HLS which files are Haskell
+so it checks them. It runs `haskell-language-server-wrapper` from your `PATH`, which
+Homebrew doesn't install with it. Its
+[README](https://github.com/dervism/hls-ij-proxy#readme) explains which Haskell tools to
+install and how to set it up in IntelliJ.
 
 ## Installing
 
