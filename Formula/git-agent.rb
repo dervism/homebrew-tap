@@ -1,8 +1,8 @@
 class GitAgent < Formula
   desc "Generate git commit messages from your changes with a language model"
   homepage "https://github.com/dervism/git-agent"
-  url "https://github.com/dervism/git-agent/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "d1f0f65b19b32aaf80a97a50af0682ffb9de5f745eab7f48b946041a3ef0b4d6"
+  url "https://github.com/dervism/git-agent/archive/refs/tags/v0.12.0.tar.gz"
+  sha256 "0be21ba83abd6697e3057c43bd002a9fe2bd0562d6e6b34d9672dc44fa4d5a26"
   license "MIT"
   head "https://github.com/dervism/git-agent.git", branch: "master"
 
